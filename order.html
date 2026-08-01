@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place an Order — Bakey Bakey</title>
+<meta name="description" content="Order your favourite Bakey Bakey treat — enter your details and we'll be in touch to confirm.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="mark" aria-hidden="true"></span>Bakey Bakey</a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="index.html#treats">Our Treats</a></li>
+        <li><a href="index.html#values">Values</a></li>
+        <li><a href="index.html#community">Community</a></li>
+      </ul>
+    </nav>
+    <a href="index.html" class="nav-cta">🏠 Home</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb reveal"><a href="index.html">Home</a> / Place an Order</p>
+      <p class="eyebrow on-dark reveal">Order</p>
+      <h1 class="reveal reveal-delay-1">Let's get your treats to you</h1>
+      <p class="tagline reveal reveal-delay-2">Fill in your details below and we'll follow up to confirm your order and delivery or pickup time.</p>
+    </div>
+  </section>
+
+  <section class="order-section">
+    <div class="container">
+      <div class="order-wrap reveal">
+
+        <form id="orderForm" novalidate>
+          <p class="required-note">Fields marked <span aria-hidden="true">*</span> are required.</p>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="fullName">Full name <span aria-hidden="true">*</span></label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="address">Delivery or pickup address <span aria-hidden="true">*</span></label>
+            <input type="text" id="address" name="address" autocomplete="street-address" required>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="treat">Treat selection <span aria-hidden="true">*</span></label>
+              <select id="treat" name="treat" required>
+                <option value="" disabled selected>Choose a treat</option>
+                <option value="Oatmeal Coconut-Sugar Cookies">Oatmeal Coconut-Sugar Cookies</option>
+                <option value="Blueberry Banana Muffins">Blueberry Banana Muffins</option>
+                <option value="Almond Butter Protein Cookies">Almond Butter Protein Cookies</option>
+                <option value="Cinnamon Apple Oat Pastry">Cinnamon Apple Oat Pastry</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="quantity">Quantity <span aria-hidden="true">*</span></label>
+              <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="preferredDate">Preferred pickup / delivery date</label>
+            <input type="date" id="preferredDate" name="preferredDate">
+          </div>
+
+          <div class="form-field">
+            <label for="notes">Special instructions (allergies, gift note, etc.)</label>
+            <textarea id="notes" name="notes"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">Place Order</button>
+          <p class="form-note">This opens your email app with your order details filled in, addressed to Bakey Bakey — we'll reply to confirm.</p>
+        </form>
+
+        <div class="order-confirm" id="orderConfirm">
+          <div class="check" aria-hidden="true">✓</div>
+          <h3>Your order is ready to send</h3>
+          <p>We've opened your email app with your order details filled in. Just hit send, and we'll get back to you shortly to confirm.</p>
+          <a href="index.html" class="btn btn-ghost">🏠 Back to Home</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="mark" aria-hidden="true"></span>Bakey Bakey</a>
+        <p>Nutritious, delicious cookies, muffins, and pastries for every craving — always a smarter choice.</p>
+        <p class="footer-slogan">Sweet Treats. Smarter Sugars.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li>412 Miller Street</li>
+          <li>Open Tue–Sun, 7am–4pm</li>
+          <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#story">Our Story</a></li>
+          <li><a href="index.html#treats">Our Treats</a></li>
+          <li><a href="index.html#values">Values</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:hello@bakeybakey.example">hello@bakeybakey.example</a></li>
+        </ul>
+        <div class="social-row" style="margin-top:12px;">
+          <a href="#" aria-label="Bakey Bakey on Instagram">IG</a>
+          <a href="#" aria-label="Bakey Bakey on Facebook">FB</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bakey Bakey. All rights reserved.</span>
+      <span>Sweet Treats. Smarter Sugars.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script>
+  // Pre-select treat from ?treat= query param, e.g. order.html?treat=Blueberry%20Banana%20Muffins
+  (function(){
+    var params = new URLSearchParams(window.location.search);
+    var treatParam = params.get('treat');
+    if(treatParam){
+      var select = document.getElementById('treat');
+      for(var i = 0; i < select.options.length; i++){
+        if(select.options[i].value === treatParam){
+          select.selectedIndex = i;
+          break;
+        }
+      }
+    }
+  })();
+
+  // Build a mailto link from the form and reveal a confirmation panel
+  (function(){
+    var form = document.getElementById('orderForm');
+    var confirmBox = document.getElementById('orderConfirm');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+
+      if(!form.checkValidity()){
+        form.reportValidity();
+        return;
+      }
+
+      var data = {
+        fullName: document.getElementById('fullName').value,
+        phone: document.getElementById('phone').value,
+        email: document.getElementById('email').value,
+        address: document.getElementById('address').value,
+        treat: document.getElementById('treat').value,
+        quantity: document.getElementById('quantity').value,
+        preferredDate: document.getElementById('preferredDate').value,
+        notes: document.getElementById('notes').value
+      };
+
+      var subject = 'New Bakey Bakey Order — ' + data.treat;
+      var bodyLines = [
+        'Name: ' + data.fullName,
+        'Phone: ' + data.phone,
+        'Email: ' + data.email,
+        'Address: ' + data.address,
+        'Treat: ' + data.treat,
+        'Quantity: ' + data.quantity,
+        'Preferred date: ' + (data.preferredDate || 'Not specified'),
+        'Notes: ' + (data.notes || 'None')
+      ];
+      var body = bodyLines.join('\n');
+
+      var mailtoLink = 'mailto:hello@bakeybakey.example?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      window.location.href = mailtoLink;
+
+      form.style.display = 'none';
+      confirmBox.classList.add('show');
+    });
+  })();
+</script>
+</body>
+</html>
